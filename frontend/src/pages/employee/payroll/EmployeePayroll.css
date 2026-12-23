@@ -1,0 +1,597 @@
+
+.epay-page {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  color: #17243a;
+}
+
+.epay-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.epay-heading h1 {
+  margin: 0 0 7px;
+  font-size: 26px;
+}
+
+.epay-heading p,
+.epay-panel-heading p,
+.epay-history-heading p {
+  margin: 0;
+  color: #8590a1;
+  font-size: 13px;
+}
+
+.epay-period {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 14px;
+  border: 1px solid #e4eaf3;
+  border-radius: 8px;
+  background: #fff;
+  color: #52637d;
+  font-size: 12px;
+}
+
+.epay-welcome {
+  min-height: 215px;
+  padding: 28px 34px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  color: #fff;
+  background: linear-gradient(115deg, #173e80, #2563b8 65%, #4384d8);
+  border-radius: 15px;
+  margin-bottom: 22px;
+}
+
+.epay-eyebrow {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #c9dcff;
+  font-weight: 700;
+}
+
+.epay-welcome h2 {
+  margin: 10px 0 6px;
+  font-size: 22px;
+}
+
+.epay-welcome p {
+  margin: 0;
+  color: #d9e7ff;
+  font-size: 12px;
+}
+
+.epay-main-amount {
+  font-size: 34px;
+  font-weight: 750;
+  margin-top: 18px;
+  letter-spacing: -1px;
+}
+
+.epay-paid-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  font-size: 11px;
+  color: #d9e7ff;
+}
+
+.epay-wallet-art {
+  width: 145px;
+  height: 145px;
+  border-radius: 30px;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.18);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: rgba(255,255,255,.85);
+  transform: rotate(8deg);
+  margin-right: 35px;
+}
+
+.epay-wallet-art span {
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.epay-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.epay-stat-card {
+  padding: 19px;
+  border: 1px solid #e9edf4;
+  border-radius: 11px;
+  background: #fff;
+  min-width: 0;
+}
+
+.epay-stat-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.epay-stat-icon.blue {
+  color: #2563eb;
+  background: #eaf1ff;
+}
+
+.epay-stat-icon.green {
+  color: #15965b;
+  background: #e8f8ef;
+}
+
+.epay-stat-icon.orange {
+  color: #df8c2b;
+  background: #fff4e5;
+}
+
+.epay-stat-icon.purple {
+  color: #8755d7;
+  background: #f2ebff;
+}
+
+.epay-stat-card > span {
+  color: #8590a1;
+  font-size: 12px;
+}
+
+.epay-stat-card h2 {
+  margin: 7px 0;
+  font-size: 21px;
+}
+
+.epay-stat-card small {
+  color: #a0a9b7;
+  font-size: 10px;
+}
+
+.epay-content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 19px;
+  margin-bottom: 22px;
+}
+
+.epay-panel {
+  min-width: 0;
+  padding: 23px;
+  border: 1px solid #e9edf4;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.epay-panel-heading,
+.epay-history-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.epay-panel-heading h2,
+.epay-history-heading h2 {
+  margin: 0 0 7px;
+  font-size: 16px;
+}
+
+.epay-month-tag {
+  background: #edf3ff;
+  color: #2866c7;
+  padding: 7px 12px;
+  border-radius: 6px;
+  font-size: 11px;
+}
+
+.epay-breakdown-title {
+  display: flex;
+  justify-content: space-between;
+  padding: 13px 0;
+  color: #2c3a50;
+  font-size: 12px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.epay-breakdown-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  color: #7a8698;
+  font-size: 12px;
+}
+
+.epay-breakdown-row strong {
+  color: #334158;
+}
+
+.deductions-title {
+  margin-top: 10px;
+}
+
+.epay-net-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 17px;
+  margin-top: 15px;
+  border-radius: 8px;
+  background: #edf4ff;
+  color: #2456a1;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.epay-net-row strong {
+  font-size: 18px;
+}
+
+.epay-payment-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #edf3ff;
+  color: #2866c7;
+}
+
+.epay-payment-details {
+  display: grid;
+  gap: 0;
+}
+
+.epay-payment-details > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 17px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.epay-payment-details span {
+  color: #8994a5;
+  font-size: 12px;
+}
+
+.epay-payment-details strong {
+  color: #344158;
+  font-size: 12px;
+  text-align: right;
+}
+
+.epay-paid-text {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #15965b !important;
+}
+
+.epay-security-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 13px;
+  margin-top: 18px;
+  border-radius: 8px;
+  background: #eff9f3;
+  color: #248253;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.epay-history {
+  padding: 23px;
+  border: 1px solid #e9edf4;
+  border-radius: 12px;
+  background: #fff;
+  margin-bottom: 20px;
+}
+
+.epay-record-count {
+  padding: 7px 12px;
+  background: #f1f4f8;
+  border-radius: 6px;
+  color: #657287;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.epay-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.epay-table {
+  width: 100%;
+  min-width: 780px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.epay-table th {
+  padding: 14px 12px;
+  background: #f7f9fc;
+  color: #7b8798;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.epay-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #eef1f5;
+  color: #647187;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.epay-table td strong {
+  color: #29364a;
+}
+
+.epay-reference {
+  color: #8390a4 !important;
+  font-size: 11px !important;
+}
+
+.epay-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #e8f8ef;
+  color: #15965b;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.epay-download-btn,
+.epay-view-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid #dce7f8;
+  background: #f5f8ff;
+  color: #2866c7;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.epay-view-btn {
+  margin-left: 6px;
+  padding: 7px;
+}
+
+.epay-download-btn:hover,
+.epay-view-btn:hover {
+  background: #e9f1ff;
+}
+
+.epay-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 18px;
+  border-radius: 9px;
+  background: #edf4ff;
+  border: 1px solid #dce8ff;
+  color: #3475e8;
+}
+
+.epay-note strong {
+  color: #294d83;
+  font-size: 12px;
+}
+
+.epay-note p {
+  color: #647b9e;
+  font-size: 11px;
+  line-height: 1.6;
+  margin: 6px 0 0;
+}
+
+.epay-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(19, 31, 52, .5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.epay-modal {
+  width: 100%;
+  max-width: 470px;
+  padding: 25px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 20px 60px rgba(0,0,0,.2);
+}
+
+.epay-modal-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.epay-modal-heading h2 {
+  margin: 0 0 5px;
+  font-size: 20px;
+}
+
+.epay-modal-heading p {
+  margin: 0;
+  color: #8994a5;
+  font-size: 12px;
+}
+
+.epay-modal-heading button {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  background: #f1f4f8;
+  cursor: pointer;
+}
+
+.epay-slip-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 15px;
+  border-radius: 9px;
+  background: #edf4ff;
+  color: #2866c7;
+}
+
+.epay-slip-brand div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.epay-slip-brand strong {
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.epay-slip-brand span {
+  font-size: 10px;
+  color: #7085a5;
+}
+
+.epay-slip-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 19px 12px;
+  padding: 22px 0;
+}
+
+.epay-slip-info div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.epay-slip-info span,
+.epay-slip-total span {
+  color: #8994a5;
+  font-size: 11px;
+}
+
+.epay-slip-info strong {
+  color: #344158;
+  font-size: 12px;
+}
+
+.epay-slip-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px;
+  border-radius: 8px;
+  background: #edf4ff;
+}
+
+.epay-slip-total strong {
+  color: #2456a1;
+  font-size: 21px;
+}
+
+.epay-primary-download {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  margin-top: 20px;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 1100px) {
+  .epay-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .epay-content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .epay-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .epay-wallet-art {
+    margin-right: 10px;
+    width: 110px;
+    height: 110px;
+  }
+}
+
+@media (max-width: 520px) {
+  .epay-stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .epay-welcome {
+    padding: 23px;
+  }
+
+  .epay-wallet-art {
+    display: none;
+  }
+
+  .epay-main-amount {
+    font-size: 29px;
+  }
+
+  .epay-panel,
+  .epay-history {
+    padding: 16px;
+  }
+
+  .epay-slip-info {
+    grid-template-columns: 1fr;
+  }
+}

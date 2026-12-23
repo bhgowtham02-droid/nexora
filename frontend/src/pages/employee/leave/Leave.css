@@ -1,0 +1,245 @@
+
+/* Employee Leave Management */
+
+.employee-leave-page {
+  width: 100%;
+  padding: 24px;
+  color: #1e293b;
+}
+
+.employee-leave-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.employee-leave-header h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.employee-leave-header p {
+  margin: 7px 0 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.employee-leave-header button,
+.employee-leave-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 17px;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.employee-leave-header button:hover,
+.employee-leave-submit:hover {
+  background: #1d4ed8;
+}
+
+.employee-leave-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.employee-leave-card {
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+}
+
+.employee-leave-card h3 {
+  margin: 0 0 12px;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.employee-leave-card strong {
+  font-size: 27px;
+}
+
+.employee-leave-section {
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  margin-bottom: 22px;
+}
+
+.employee-leave-section h2 {
+  margin: 0 0 18px;
+  font-size: 18px;
+}
+
+.employee-leave-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.employee-leave-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.employee-leave-table th,
+.employee-leave-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  font-size: 13px;
+}
+
+.employee-leave-table th {
+  color: #64748b;
+  background: #f8fafc;
+  font-weight: 600;
+}
+
+.employee-leave-status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.employee-leave-status.pending {
+  color: #a16207;
+  background: #fef3c7;
+}
+
+.employee-leave-status.approved {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.employee-leave-status.rejected {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.employee-leave-empty {
+  padding: 30px;
+  color: #64748b;
+  text-align: center;
+}
+
+.employee-leave-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.55);
+}
+
+.employee-leave-modal {
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+}
+
+.employee-leave-modal h2 {
+  margin: 0 0 20px;
+}
+
+.employee-leave-form {
+  display: grid;
+  gap: 15px;
+}
+
+.employee-leave-form label {
+  display: grid;
+  gap: 7px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.employee-leave-form input,
+.employee-leave-form select,
+.employee-leave-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  background: white;
+  color: #1e293b;
+  font: inherit;
+}
+
+.employee-leave-form input:focus,
+.employee-leave-form select:focus,
+.employee-leave-form textarea:focus {
+  border-color: #2563eb;
+}
+
+.employee-leave-form textarea {
+  min-height: 95px;
+  resize: vertical;
+}
+
+.employee-leave-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.employee-leave-cancel {
+  padding: 11px 17px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  background: white;
+  color: #334155;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .employee-leave-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .employee-leave-page {
+    padding: 14px;
+  }
+
+  .employee-leave-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .employee-leave-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .employee-leave-section {
+    padding: 15px;
+  }
+}

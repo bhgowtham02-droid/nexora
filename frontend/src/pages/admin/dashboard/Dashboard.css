@@ -1,0 +1,292 @@
+
+.dashboard {
+  width: 100%;
+  max-width: 100%;
+  color: #172554;
+  overflow: hidden;
+}
+
+/* Dashboard Heading */
+
+.dashboard-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 27px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.dashboard-heading h1 {
+  font-size: 25px;
+  margin-bottom: 7px;
+}
+
+.dashboard-heading p {
+  font-size: 13px;
+  color: #8993a7;
+}
+
+.dashboard-date {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 16px;
+  background: white;
+  border: 1px solid #e8edf5;
+  border-radius: 9px;
+  color: #475569;
+}
+
+/* Statistics Cards */
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.dashboard-card {
+  min-width: 0;
+  background: white;
+  border: 1px solid #edf0f5;
+  border-radius: 13px;
+  padding: 22px;
+}
+
+.dashboard-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-card-top p {
+  font-size: 12px;
+  color: #8490a5;
+}
+
+.dashboard-card-top h2 {
+  font-size: 27px;
+  margin-top: 10px;
+}
+
+.dashboard-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+}
+
+.dashboard-icon.blue {
+  background: #eaf1ff;
+  color: #2563eb;
+}
+
+.dashboard-icon.green {
+  background: #e8f8ef;
+  color: #16a34a;
+}
+
+.dashboard-icon.red {
+  background: #fff0f0;
+  color: #ef4444;
+}
+
+.dashboard-icon.orange {
+  background: #fff5e8;
+  color: #f59e0b;
+}
+
+.dashboard-change {
+  display: block;
+  font-size: 11px;
+  color: #16a34a;
+  margin-top: 18px;
+}
+
+/* Dashboard Panels - Vertical Layout */
+
+.dashboard-content-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.dashboard-panel {
+  width: 100%;
+  min-width: 0;
+  background: white;
+  border: 1px solid #edf0f5;
+  border-radius: 13px;
+  padding: 22px;
+}
+
+/* Panel Heading */
+
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.panel-heading h3 {
+  font-size: 16px;
+}
+
+.panel-heading p {
+  font-size: 11px;
+  color: #929bad;
+  margin-top: 6px;
+}
+
+/* Attendance */
+
+.attendance-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 15px 0;
+  flex-wrap: wrap;
+}
+
+.attendance-circle {
+  width: 145px;
+  height: 145px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: conic-gradient(
+    #2563eb 0% 88%,
+    #e9effa 88% 100%
+  );
+}
+
+.attendance-circle > div {
+  width: 112px;
+  height: 112px;
+  background: white;
+  border-radius: 50%;
+  display: grid;
+  place-content: center;
+  text-align: center;
+}
+
+.attendance-circle h2 {
+  font-size: 25px;
+}
+
+.attendance-circle span {
+  font-size: 10px;
+  color: #8993a7;
+}
+
+.attendance-details {
+  min-width: 160px;
+}
+
+.attendance-details p {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  color: #64748b;
+  margin: 15px 0;
+}
+
+.attendance-details b {
+  margin-left: auto;
+  color: #263449;
+}
+
+.dot,
+.activity-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dot.present {
+  background: #2563eb;
+}
+
+.dot.absent {
+  background: #ef4444;
+}
+
+.dot.leave {
+  background: #f59e0b;
+}
+
+/* Recent Activities */
+
+.activity-item {
+  display: flex;
+  gap: 13px;
+  padding: 14px 0;
+  border-bottom: 1px solid #f0f2f6;
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+}
+
+.activity-item h4 {
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.activity-item p {
+  font-size: 11px;
+  color: #8993a7;
+}
+
+.activity-item small {
+  display: block;
+  font-size: 10px;
+  color: #a0a9b8;
+  margin-top: 6px;
+}
+
+.activity-dot {
+  margin-top: 4px;
+}
+
+.activity-dot.blue {
+  background: #2563eb;
+}
+
+.activity-dot.green {
+  background: #16a34a;
+}
+
+.activity-dot.orange {
+  background: #f59e0b;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-heading h1 {
+    font-size: 20px;
+  }
+
+  .dashboard-panel {
+    padding: 16px;
+  }
+
+  .attendance-summary {
+    justify-content: center;
+  }
+}

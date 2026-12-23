@@ -1,0 +1,676 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.nexora-login {
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+  font-family: "Inter", sans-serif;
+  color: #10264f;
+}
+
+/* =================================
+   BACKGROUND IMAGE
+================================= */
+
+.login-background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 0;
+}
+
+.login-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(235, 244, 255, 0.12);
+  z-index: 1;
+}
+
+/* =================================
+   MAIN LAYOUT
+================================= */
+
+.login-main {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: clamp(15px, 3vw, 45px);
+  padding: clamp(15px, 3vh, 35px) 6%;
+}
+
+/* =================================
+   LEFT SECTION
+================================= */
+
+.login-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+/* BRAND */
+
+.nexora-brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: clamp(20px, 5vh, 55px);
+}
+
+.nexora-logo {
+  width: clamp(48px, 5vw, 68px);
+  height: clamp(48px, 5vw, 68px);
+  flex-shrink: 0;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #1599ff, #073c9e);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(32px, 4vw, 45px);
+  font-weight: 800;
+  box-shadow: 0 10px 25px rgba(0, 82, 190, 0.25);
+}
+
+.brand-details h1 {
+  font-size: clamp(27px, 3vw, 40px);
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #092451;
+}
+
+.brand-details p {
+  font-size: 12px;
+  margin-top: 5px;
+  color: #263f68;
+}
+
+/* HEADING */
+
+.login-heading {
+  max-width: 650px;
+}
+
+.login-eyebrow {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  color: #1265ce;
+}
+
+.login-heading h2 {
+  font-size: clamp(29px, 3.8vw, 48px);
+  line-height: 1.15;
+  font-weight: 800;
+  margin: 15px 0;
+  color: #102b59;
+}
+
+.login-heading h2 span {
+  color: #1269db;
+}
+
+.login-heading p {
+  font-size: clamp(13px, 1.3vw, 16px);
+  line-height: 1.6;
+  max-width: 480px;
+  color: #273e60;
+}
+
+/* =================================
+   FEATURE CARDS
+================================= */
+
+.login-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: clamp(18px, 3vh, 30px);
+}
+
+.feature-card {
+  width: clamp(90px, 9vw, 115px);
+  min-height: clamp(80px, 12vh, 105px);
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 13px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(20, 64, 115, 0.08);
+  transition: 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.feature-card svg {
+  width: 23px;
+  height: 23px;
+  color: #0752ae;
+}
+
+.feature-card span {
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #142d55;
+}
+
+/* FOOTER */
+
+.login-footer {
+  margin-top: clamp(18px, 4vh, 40px);
+  font-size: 10px;
+  color: #203a61;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* =================================
+   RIGHT SECTION
+================================= */
+
+.login-form-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+  min-height: 0;
+}
+
+/* =================================
+   GLASS LOGIN CARD
+================================= */
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+
+  padding: clamp(18px, 3vh, 30px)
+    clamp(20px, 3vw, 38px);
+
+  background: rgba(255, 255, 255, 0.48);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 22px;
+
+  box-shadow: 0 20px 50px rgba(19, 53, 99, 0.12);
+}
+
+/* LOGIN LOGO */
+
+.login-card-logo {
+  width: clamp(45px, 6vh, 58px);
+  height: clamp(45px, 6vh, 58px);
+  border-radius: 50%;
+  background: rgba(227, 239, 255, 0.75);
+  color: #0756bb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 35px;
+  font-weight: 800;
+  margin: 0 auto 10px;
+}
+
+/* WELCOME */
+
+.login-welcome {
+  text-align: center;
+  margin-bottom: clamp(14px, 2.5vh, 24px);
+}
+
+.login-welcome h2 {
+  font-size: clamp(21px, 2.2vw, 27px);
+  font-weight: 800;
+  color: #102750;
+}
+
+.login-welcome p {
+  font-size: 12px;
+  color: #435875;
+  margin-top: 6px;
+}
+
+/* =================================
+   INPUT FIELDS
+================================= */
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-card form > label {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 7px;
+  color: #263e63;
+}
+
+.form-input {
+  height: clamp(42px, 6vh, 50px);
+
+  border: 1px solid rgba(180, 200, 225, 0.7);
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  margin-bottom: clamp(12px, 2vh, 17px);
+
+  background: rgba(255, 255, 255, 0.55);
+  color: #244a7d;
+  transition: 0.2s;
+}
+
+.form-input:focus-within {
+  border-color: #2478e5;
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 0 0 3px rgba(36, 120, 229, 0.1);
+}
+
+.form-input input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #172b4d;
+  font-size: 13px;
+}
+
+.form-input input::placeholder {
+  color: #718198;
+}
+
+.eye-button {
+  border: none;
+  background: transparent;
+  color: #34547b;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* =================================
+   REMEMBER ME
+================================= */
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0 17px;
+  gap: 10px;
+}
+
+.remember-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: #344966;
+  cursor: pointer;
+}
+
+.remember-option input {
+  width: 15px;
+  height: 15px;
+  accent-color: #1265d5;
+}
+
+.login-options a {
+  font-size: 11px;
+  color: #0965d9;
+  font-weight: 700;
+}
+
+/* =================================
+   SIGN IN BUTTON
+================================= */
+
+.signin-button {
+  height: 47px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(110deg, #1479ed, #06358f);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 9px 20px rgba(10, 77, 177, 0.2);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.signin-button:hover {
+  transform: translateY(-2px);
+}
+
+.signin-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* =================================
+   DIVIDER
+================================= */
+
+.login-divider {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: 16px 0;
+  color: #435875;
+  font-size: 12px;
+}
+
+.login-divider span {
+  flex: 1;
+  height: 1px;
+  background: rgba(220, 229, 241, 0.85);
+}
+
+/* =================================
+   GOOGLE BUTTON
+================================= */
+
+.google-button {
+  width: 100%;
+  height: 44px;
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid rgba(184, 204, 233, 0.85);
+  border-radius: 10px;
+  color: #203c63;
+  font-weight: 700;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.google-button:hover {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: #4386e3;
+}
+
+.google-g {
+  font-size: 20px;
+  font-weight: 800;
+  color: #4285f4;
+}
+
+/* =================================
+   SECURITY
+================================= */
+
+.login-security {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 10px;
+  color: #35547b;
+}
+
+.login-security svg {
+  color: #0873dc;
+}
+
+/* =================================
+   SHORT DESKTOP SCREENS
+================================= */
+
+@media (max-height: 750px) and (min-width: 801px) {
+  .login-main {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    gap: 20px;
+  }
+
+  .nexora-brand {
+    margin-bottom: 20px;
+  }
+
+  .login-heading h2 {
+    font-size: clamp(27px, 3vw, 38px);
+    margin: 10px 0;
+  }
+
+  .login-features {
+    margin-top: 16px;
+    gap: 9px;
+  }
+
+  .feature-card {
+    min-height: 72px;
+  }
+
+  .login-footer {
+    margin-top: 15px;
+  }
+
+  .login-card {
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  .login-welcome {
+    margin-bottom: 13px;
+  }
+
+  .form-input {
+    margin-bottom: 11px;
+  }
+
+  .login-divider {
+    margin: 12px 0;
+  }
+
+  .login-security {
+    margin-top: 12px;
+  }
+}
+
+/* =================================
+   TABLET AND MOBILE
+================================= */
+
+@media (max-width: 800px) {
+  .login-main {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    justify-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+
+  .login-info {
+    align-items: center;
+    text-align: center;
+  }
+
+  .nexora-brand {
+    margin-bottom: 10px;
+  }
+
+  .login-heading h2 {
+    font-size: clamp(22px, 4vw, 32px);
+    margin: 8px 0;
+  }
+
+  .login-heading p {
+    font-size: 12px;
+    margin: auto;
+  }
+
+  .login-eyebrow {
+    font-size: 9px;
+  }
+
+  .login-features,
+  .login-footer {
+    display: none;
+  }
+
+  .login-form-section {
+    width: 100%;
+  }
+
+  .login-card {
+    max-width: 430px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+  .login-main {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .nexora-logo {
+    width: 43px;
+    height: 43px;
+    font-size: 28px;
+  }
+
+  .brand-details h1 {
+    font-size: 25px;
+  }
+
+  .brand-details p {
+    font-size: 10px;
+  }
+
+  .login-card {
+    padding: 17px 18px;
+    border-radius: 18px;
+  }
+
+  .login-card-logo {
+    width: 42px;
+    height: 42px;
+    font-size: 29px;
+    margin-bottom: 7px;
+  }
+
+  .login-welcome {
+    margin-bottom: 12px;
+  }
+
+  .login-welcome h2 {
+    font-size: 21px;
+  }
+
+  .login-options {
+    margin-bottom: 13px;
+  }
+}
+
+/* VERY SHORT SCREENS */
+
+@media (max-height: 600px) {
+  .login-main {
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+
+  .nexora-brand {
+    margin-bottom: 8px;
+  }
+
+  .login-heading h2 {
+    font-size: 25px;
+    margin: 6px 0;
+  }
+
+  .login-heading p {
+    font-size: 11px;
+  }
+
+  .login-card {
+    padding: 10px 20px;
+  }
+
+  .login-card-logo {
+    display: none;
+  }
+
+  .login-welcome {
+    margin-bottom: 8px;
+  }
+
+  .login-welcome h2 {
+    font-size: 19px;
+  }
+
+  .form-input {
+    height: 37px;
+    margin-bottom: 8px;
+  }
+
+  .signin-button,
+  .google-button {
+    height: 38px;
+  }
+
+  .login-divider {
+    margin: 8px 0;
+  }
+
+  .login-security {
+    margin-top: 8px;
+  }
+}

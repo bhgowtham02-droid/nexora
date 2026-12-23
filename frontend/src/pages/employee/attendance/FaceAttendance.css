@@ -1,0 +1,511 @@
+
+.smart-attendance {
+  padding: 28px;
+  color: #172b4d;
+  min-height: 100%;
+  background: #f7f9fc;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.attendance-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.attendance-tag {
+  color: #3478e5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.attendance-heading h1 {
+  font-size: 29px;
+  margin: 9px 0;
+  color: #172b4d;
+}
+
+.attendance-heading p {
+  color: #7a879b;
+  margin: 0;
+  font-size: 14px;
+}
+
+.attendance-live {
+  background: #eaf2ff;
+  color: #3478e5;
+  padding: 11px 16px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.attendance-live span,
+.camera-indicator span {
+  height: 8px;
+  width: 8px;
+  background: #22b573;
+  border-radius: 50%;
+}
+
+.attendance-methods {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 23px;
+}
+
+.method-card {
+  background: #ffffff;
+  border: 1px solid #e7ecf4;
+  border-radius: 15px;
+  padding: 19px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+  color: inherit;
+}
+
+.method-card:hover {
+  border-color: #8ab4ff;
+  transform: translateY(-2px);
+}
+
+.method-card.selected {
+  border: 1.5px solid #3478e5;
+  background: #f2f7ff;
+  box-shadow: 0 5px 18px rgba(52, 120, 229, 0.08);
+}
+
+.method-icon {
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #eaf2ff;
+  color: #3478e5;
+  display: grid;
+  place-items: center;
+  font-size: 27px;
+}
+
+.method-card h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+}
+
+.method-card p {
+  color: #8995a7;
+  font-size: 11px;
+  margin: 0;
+}
+
+.method-status {
+  margin-left: auto;
+  white-space: nowrap;
+  font-size: 10px;
+  font-weight: 700;
+  color: #3478e5;
+  background: #eaf2ff;
+  padding: 6px 9px;
+  border-radius: 20px;
+}
+
+.attendance-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(280px, 0.9fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.camera-panel,
+.attendance-action-card,
+.attendance-info-card {
+  background: #ffffff;
+  border: 1px solid #e8edf4;
+  border-radius: 17px;
+  padding: 23px;
+  box-shadow: 0 5px 20px rgba(27, 48, 78, 0.035);
+}
+
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.panel-heading h2,
+.attendance-action-card h2 {
+  font-size: 18px;
+  margin: 0 0 7px;
+  color: #172b4d;
+}
+
+.panel-heading p,
+.attendance-action-card > p {
+  font-size: 12px;
+  color: #8995a7;
+  margin: 0;
+}
+
+.secure-label {
+  color: #1a9b69;
+  background: #eaf9f2;
+  padding: 7px 10px;
+  font-size: 10px;
+  border-radius: 6px;
+  font-weight: 800;
+}
+
+.camera-screen {
+  position: relative;
+  height: 350px;
+  overflow: hidden;
+  background: #101c30;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+}
+
+.camera-screen video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scaleX(-1);
+  position: absolute;
+  inset: 0;
+}
+
+.camera-placeholder {
+  text-align: center;
+  color: #ffffff;
+  padding: 20px;
+  z-index: 1;
+}
+
+.camera-symbol {
+  font-size: 55px;
+  margin-bottom: 15px;
+  color: #8ab4ff;
+}
+
+.camera-placeholder h3 {
+  font-size: 17px;
+  margin: 0 0 8px;
+}
+
+.camera-placeholder p {
+  color: #aab8cc;
+  font-size: 12px;
+}
+
+.camera-corners {
+  position: absolute;
+  inset: 50px 20%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.camera-corners span {
+  position: absolute;
+  width: 35px;
+  height: 35px;
+  border-color: #75b4ff;
+  border-style: solid;
+}
+
+.camera-corners span:nth-child(1) {
+  top: 0;
+  left: 0;
+  border-width: 3px 0 0 3px;
+  border-radius: 7px 0 0 0;
+}
+
+.camera-corners span:nth-child(2) {
+  top: 0;
+  right: 0;
+  border-width: 3px 3px 0 0;
+  border-radius: 0 7px 0 0;
+}
+
+.camera-corners span:nth-child(3) {
+  bottom: 0;
+  left: 0;
+  border-width: 0 0 3px 3px;
+  border-radius: 0 0 0 7px;
+}
+
+.camera-corners span:nth-child(4) {
+  bottom: 0;
+  right: 0;
+  border-width: 0 3px 3px 0;
+  border-radius: 0 0 7px 0;
+}
+
+.camera-indicator {
+  position: absolute;
+  z-index: 3;
+  top: 14px;
+  left: 14px;
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 6px;
+  padding: 7px 10px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.camera-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 17px;
+}
+
+.primary-attendance-btn,
+.secondary-attendance-btn {
+  padding: 12px 19px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+}
+
+.primary-attendance-btn {
+  background: #3478e5;
+  color: white;
+}
+
+.primary-attendance-btn:hover {
+  background: #2265d1;
+}
+
+.secondary-attendance-btn {
+  background: #edf2f8;
+  color: #40536d;
+}
+
+.primary-attendance-btn:disabled,
+.secondary-attendance-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.device-placeholder {
+  min-height: 350px;
+  background: #f7f9fd;
+  border: 1px dashed #cbd8eb;
+  border-radius: 13px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+}
+
+.large-method-icon {
+  font-size: 70px;
+  color: #3478e5;
+  margin-bottom: 15px;
+}
+
+.device-placeholder h2 {
+  font-size: 19px;
+  margin: 0 0 9px;
+}
+
+.device-placeholder p {
+  font-size: 13px;
+  color: #8995a7;
+  max-width: 300px;
+  line-height: 1.6;
+}
+
+.device-badge {
+  background: #fff2dc;
+  color: #aa751d;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-top: 12px;
+}
+
+.verification-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 18px;
+  background: #f2f7ff;
+  padding: 13px;
+  border-radius: 9px;
+  color: #496487;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.message-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #3478e5;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.attendance-side {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.attendance-type-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  padding: 5px;
+  background: #f0f3f8;
+  border-radius: 9px;
+  margin: 22px 0;
+}
+
+.attendance-type-switch button {
+  border: none;
+  padding: 11px 7px;
+  color: #78869b;
+  background: transparent;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.attendance-type-switch button.active {
+  background: #ffffff;
+  color: #3478e5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.attendance-selection {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  border: 1px solid #e9eef5;
+  padding: 14px;
+  border-radius: 9px;
+  margin-bottom: 16px;
+}
+
+.attendance-selection span {
+  font-size: 11px;
+  color: #8995a7;
+}
+
+.attendance-selection strong {
+  font-size: 13px;
+}
+
+.verify-attendance-btn {
+  width: 100%;
+  border: none;
+  padding: 14px;
+  border-radius: 9px;
+  color: white;
+  background: #3478e5;
+  font-weight: 700;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.verify-attendance-btn:hover {
+  background: #2265d1;
+}
+
+.attendance-security-note {
+  font-size: 11px;
+  line-height: 1.6;
+  color: #8995a7;
+  margin: 16px 0 0;
+}
+
+.attendance-security-note span {
+  color: #3478e5;
+  margin-right: 5px;
+}
+
+.attendance-info-card h3 {
+  font-size: 14px;
+  margin: 0 0 17px;
+}
+
+.security-item {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 11px;
+  color: #748198;
+  margin-bottom: 13px;
+}
+
+.security-item:last-child {
+  margin-bottom: 0;
+}
+
+.security-item span {
+  color: #19a36f;
+  font-weight: 800;
+}
+
+@media (max-width: 1050px) {
+  .attendance-main {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .smart-attendance {
+    padding: 16px;
+  }
+
+  .attendance-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .attendance-methods {
+    grid-template-columns: 1fr;
+  }
+
+  .method-card {
+    padding: 15px;
+  }
+
+  .camera-screen {
+    height: 260px;
+  }
+
+  .camera-panel,
+  .attendance-action-card,
+  .attendance-info-card {
+    padding: 16px;
+  }
+
+  .method-status {
+    font-size: 9px;
+  }
+}
