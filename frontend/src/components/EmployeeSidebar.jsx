@@ -10,28 +10,28 @@ import {
   TrendingUp,
   Settings,
   LogOut,
-  Building2
 } from "lucide-react";
 
-import { getCurrentUser, clearAuthData } from "../services/api";
 import "./EmployeeSidebar.css";
+import NexoraLogo from "../assets/Nexora.png";
+import { getCurrentUser, clearAuthData } from "../services/api";
+
+const menuItems = [
+  { name: "Dashboard", path: "/employee/dashboard", icon: LayoutDashboard },
+  { name: "My Profile", path: "/employee/profile", icon: UserRound },
+  { name: "My Attendance", path: "/employee/attendance", icon: CalendarCheck },
+  { name: "Leave Management", path: "/employee/leave", icon: CalendarDays },
+  { name: "My Payroll", path: "/employee/payroll", icon: Wallet },
+  { name: "My Performance", path: "/employee/performance", icon: TrendingUp },
+  { name: "Settings", path: "/employee/settings", icon: Settings },
+];
 
 export default function EmployeeSidebar() {
   const navigate = useNavigate();
-
   const currentUser = getCurrentUser();
+
   const employeeName = currentUser?.name || "Employee";
   const employeeInitial = employeeName.charAt(0).toUpperCase();
-
-  const menuItems = [
-    { name: "Dashboard", path: "/employee/dashboard", icon: LayoutDashboard },
-    { name: "My Profile", path: "/employee/profile", icon: UserRound },
-    { name: "My Attendance", path: "/employee/attendance", icon: CalendarCheck },
-    { name: "Leave Management", path: "/employee/leave", icon: CalendarDays },
-    { name: "My Payroll", path: "/employee/payroll", icon: Wallet },
-    { name: "My Performance", path: "/employee/performance", icon: TrendingUp },
-    { name: "Settings", path: "/employee/settings", icon: Settings }
-  ];
 
   const handleLogout = () => {
     clearAuthData();
@@ -41,18 +41,20 @@ export default function EmployeeSidebar() {
   return (
     <aside className="employee-sidebar">
       <div className="employee-sidebar-brand">
-        <div className="employee-brand-icon">
-          <Building2 size={23} />
-        </div>
+        <img
+          src={NexoraLogo}
+          alt="NEXORA Logo"
+          className="employee-brand-image"
+        />
 
         <div>
           <h2>NEXORA</h2>
-          <p>Employee Portal</p>
+          <span>Employee Portal</span>
         </div>
       </div>
 
       <div className="employee-sidebar-section">
-        <p className="employee-menu-heading">WORKSPACE</p>
+        <div className="employee-menu-heading">WORKSPACE</div>
 
         <nav className="employee-sidebar-nav">
           {menuItems.map((item) => {
@@ -62,11 +64,14 @@ export default function EmployeeSidebar() {
               <NavLink
                 key={item.path}
                 to={item.path}
+                end={item.path === "/employee/dashboard"}
                 className={({ isActive }) =>
-                  isActive ? "employee-nav-link active" : "employee-nav-link"
+                  isActive
+                    ? "employee-nav-link active"
+                    : "employee-nav-link"
                 }
               >
-                <Icon size={19} strokeWidth={1.9} />
+                <Icon size={19} />
                 <span>{item.name}</span>
               </NavLink>
             );
@@ -82,11 +87,12 @@ export default function EmployeeSidebar() {
 
           <div className="employee-user-details">
             <h4>{employeeName}</h4>
-            <p>Employee</p>
+            <span>Employee</span>
           </div>
         </div>
 
         <button
+          type="button"
           className="employee-logout-button"
           onClick={handleLogout}
         >

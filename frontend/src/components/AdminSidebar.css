@@ -135,3 +135,10 @@
 .admin-logout:hover {
   background: #fff1f1;
 }
+
+.admin-brand-image {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  flex-shrink: 0;
+}

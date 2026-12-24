@@ -1,3 +1,4 @@
+
 import React from "react";
 import { NavLink, useNavigate } from "react-router-dom";
 import {
@@ -15,6 +16,7 @@ import {
 } from "lucide-react";
 
 import "./AdminSidebar.css";
+import NexoraLogo from "../assets/Nexora.png";
 
 const menuItems = [
   { name: "Dashboard", path: "/admin/dashboard", icon: LayoutDashboard },
@@ -33,14 +35,20 @@ export default function AdminSidebar() {
   const navigate = useNavigate();
 
   const handleLogout = () => {
-    localStorage.removeItem("token");
-    navigate("/login");
+    localStorage.removeItem("nexora_token");
+    localStorage.removeItem("nexora_user");
+    navigate("/login", { replace: true });
   };
 
   return (
     <aside className="admin-sidebar">
       <div className="admin-brand">
-        <div className="admin-brand-logo">N</div>
+        <img
+          src={NexoraLogo}
+          alt="NEXORA Logo"
+          className="admin-brand-image"
+        />
+
         <div className="admin-brand-info">
           <h2>NEXORA</h2>
           <span>Human Resource Management</span>
